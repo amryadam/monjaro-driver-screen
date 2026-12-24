@@ -1,0 +1,29 @@
+# Secrets and local environment
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# OS and editor artifacts
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+
+# Build outputs
+build/
+dist/
+out/
+*.log
+
+# Android builds, apps and signing keys
+.gradle/
+local.properties
+captures/
+*.apk
+*.aab
+*.keystore
+*.jks
+*.p12
