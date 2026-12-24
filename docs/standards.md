@@ -13,7 +13,7 @@ Posture, stack conventions, the Code Comments Standard, and automated checks for
 
 - **Toolchain and fast CI check:** keep build and lint steps deterministic and fast.
   `.github/workflows/flow.yml` runs `shellcheck` across tracked shell scripts and `.githooks/`, and runs `scripts/lint.sh` if present, without running test suites on CI.
-- **Boundaries and config:** keep module interfaces explicit, validate configuration at process startup, and maintain a clean multi-stage `Dockerfile` for `linux/arm64` container builds.
+- **Boundaries and config:** keep module interfaces explicit, and validate configuration when the app starts.
 - **Local verification:** add an executable `scripts/verify` when the project grows automated tests so `.githooks/pre-push` runs them automatically before pushes to `dev`.
 
 ### Comment syntax and limits

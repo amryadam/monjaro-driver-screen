@@ -29,10 +29,9 @@ Documentation in this repository has two tiers:
 | `docs/dev/` | Tier 2 development docs (`specs/`, `plans/`, `test-runs/`, `adrs/`) |
 | `.githooks/` | Local git hooks enforcing the sequential `feature -> dev -> main` flow |
 | `.claude/settings.json` | Agent `PreToolUse` Bash guard (`scripts/guard`) and `SessionStart` hook setup |
-| `.github/workflows/` | CI workflows (`flow.yml`, `after-the-fact.yml`, `cleanup-merged-branch.yml`, `image.yml`, `release.yml`) |
+| `.github/workflows/` | CI workflows (`flow.yml`, `after-the-fact.yml`, `cleanup-merged-branch.yml`) |
 | `.github/ISSUE_TEMPLATE/` | Structured issue forms (`bug`, `feature`, `task`, `docs`) |
-| `scripts/` | Flow checks, comment standards scanner, release notes, label setup, and git guard |
-| `Dockerfile` | Container image build (`linux/arm64`) |
+| `scripts/` | Flow checks, comment standards scanner, label setup, and git guard |
 
 ## Documentation index
 
@@ -42,7 +41,7 @@ Documentation in this repository has two tiers:
 | Write code, format comments, or add checks | [docs/standards.md](docs/standards.md) |
 | Run tests or claim a task is done | [docs/testing.md](docs/testing.md) |
 | Branch, use worktrees, merge into `dev`, or promote `main` | [docs/development.md](docs/development.md) |
-| Understand SemVer tags, hotfixes, GHCR images, or releases | [docs/release.md](docs/release.md) |
+| Understand SemVer tags, hotfixes, or releases | [docs/release.md](docs/release.md) |
 | Open, label, triage, or close an issue | [docs/issues.md](docs/issues.md) |
 | Change a feature or module's internals | [docs/features/](docs/features/) |
 

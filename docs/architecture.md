@@ -7,7 +7,7 @@ Update this document in the same commit whenever module boundaries, runtime comp
 
 Driver-screen companion app for the Geely Monjaro (KX11): shows the next turn, arrival time and song around the car's own readings while DiPlay shows the CarPlay map.
 
-This repository is structured as a single deployable unit built and released as an immutable `linux/arm64` container image.
+This repository holds one Android app for the driver screen of the Geely Monjaro (KX11).
 
 ## Module and package boundaries
 
@@ -19,7 +19,7 @@ Define each logical module's public entry points and private internals explicitl
 
 ## Runtime topology
 
-- **Application service:** packaged by `Dockerfile` as a non-root `linux/arm64` container published to `ghcr.io/amryadam/monjaro-driver-screen`.
+- **App:** no app code exists yet.
 - **External dependencies:** document databases, caches, message brokers, and third-party APIs here as they are introduced.
 
 ## Request and data flow
@@ -43,5 +43,4 @@ Client / Caller
 | `docs/dev/` | Point-in-time specs, plans, test-run reports, and ADRs |
 | `.githooks/` | Local git hooks (`post-checkout`, `pre-commit`, `pre-merge-commit`, `pre-push`) |
 | `.github/` | Issue forms (`ISSUE_TEMPLATE/`) and CI/CD workflows (`workflows/`) |
-| `scripts/` | Repository guardrails, flow checks, comment scanner, labels, and release notes |
-| `Dockerfile` | Container build definition (`linux/arm64`) |
+| `scripts/` | Repository guardrails, flow checks, comment scanner, and labels |

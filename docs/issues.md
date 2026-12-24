@@ -20,7 +20,7 @@ Choose the matching issue form under `.github/ISSUE_TEMPLATE/`; blank issues are
 | --- | --- | --- |
 | `type:bug` | Behaviour that differs from the docs, spec, or contract | `Request handler returns 500 when token is expired` |
 | `type:feature` | New behaviour a user or client can observe | `Add CSV export endpoint for audit events` |
-| `type:task` | Work with no new behaviour: refactor, dependency bump, CI, infra, tests | `Upgrade container base image to latest LTS` |
+| `type:task` | Work with no new behaviour: refactor, dependency bump, CI, infra, tests | `Update the Android Gradle plugin` |
 | `type:docs` | A reference document under `docs/` that is wrong or missing | `development.md omits hotfix back-merge step` |
 
 While this repository is private, report security issues as ordinary issues labeled `priority:p0` so only collaborators can read them, and keep details out of public channels.
